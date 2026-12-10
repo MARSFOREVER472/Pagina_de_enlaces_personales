@@ -2,6 +2,6 @@
 
 ## **_Dentro de esta sección vamos a crear nuestro primer proyecto utilizando solamente los archivos con extensiones HTML y CSS dentro de este curso!_**
 
-### **_Entonces, vamos a estar creando esta página que tienes aquí en pantalla, la cuál es una copia de un "LinkTree"..._**
+### **_Entonces, vamos a estar creando esta página que tienes aquí en pantalla, la cuál es una copia del "LinkTree"..._**
 
 **_Enlace de Prueba:_** ```file:///C:/Users/mars_/Pagina_de_enlaces_personales/Proyectos/index.html```
